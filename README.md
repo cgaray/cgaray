@@ -4,9 +4,8 @@ I also work on genome-scale metabolic modeling and the linear and mixed-integer 
 
 **Computational biology**
 
-- A metabolic modeling toolkit in Rust, with FBA, FVA, gene deletions and expression integration. Not public yet.
-- Methods for mapping transcriptomic data onto genome-scale models of *Mycobacterium tuberculosis*. Not public yet.
-- A macOS build fix for `vt` in [bioconda](https://github.com/bioconda/bioconda-recipes/pull/10452).
+- A metabolic modeling toolkit in Rust, with FBA, FVA, gene deletions and expression integration
+- Methods for mapping transcriptomic data onto genome-scale models of *Mycobacterium tuberculosis*
 
 **Optimization**
 
