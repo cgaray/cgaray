@@ -1,4 +1,4 @@
-I'm a computational biologist in Boston. I work at [Paradigm4](https://www.paradigm4.com) on tools that make biobank-scale phenotypic and clinical genomic data easier for researchers to use, including data from the Million Veteran Program (MVP) and UK Biobank.
+I'm a computational biologist in Boston. I work at [Paradigm4](https://www.paradigm4.com) on tools that make biobank-scale phenotypic and clinical genomic data easier for researchers to use, including data from the Million Veteran Program (MVP) and UK Biobank. At MITRE, I helped build internal tools for MVP.
 
 I also work on genome-scale metabolic modeling and the linear and mixed-integer programming solvers it depends on.
 
