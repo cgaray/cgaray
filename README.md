@@ -13,4 +13,4 @@ I also work on genome-scale metabolic modeling and the linear and mixed-integer 
 - [feasible](https://github.com/cgaray/feasible) is an LP, QP, MIP and MIQP solver written in Rust. You can [try it in the browser](https://cgaray.github.io/feasible/).
 - [solver-arena](https://github.com/cgaray/solver-arena) benchmarks open-source LP, QP and MIP solvers.
 
-More at [cgaray.github.io](https://cgaray.github.io).
+More at [cgaray.github.io](https://cgaray.github.io) · [ORCID](https://orcid.org/0000-0002-2682-5508)
