@@ -4,6 +4,7 @@ I work on computational biology, mostly genome-scale metabolic modeling: predict
 
 **Computational biology**
 
+- At [Paradigm4](https://www.paradigm4.com), I work on tools that make biobank-scale data (phenotypic and clinical genomic) more accessible to researchers.
 - Currently building a constraint-based metabolic modeling toolkit in Rust (FBA, FVA, gene deletions, expression integration) and working on methods that map transcriptomic data onto genome-scale models of *Mycobacterium tuberculosis*. Not public yet.
 - [pyglpk](https://github.com/cgaray/pyglpk): a maintained fork of Thomas Finley's Python interface to GLPK, updated for GLPK 5.0 and Python 3.
 - Contributor to [bioconda](https://github.com/bioconda/bioconda-recipes/pull/10452).
